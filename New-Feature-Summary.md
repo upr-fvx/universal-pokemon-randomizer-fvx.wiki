@@ -18,7 +18,7 @@ A set of type restrictions for starter Pokemon, including:
 * None : Any type may be chosen
 * Fire, Water, Grass : One pokemon of each of the three classic starter types. The new starters are placed in their original corresponding slots, so any other game features that depend on your starter choice (e.g. the Trio gym) should follow the element of the starter you chose.
 * Any type triangle : Chooses any three types that form a triangle such that each is super-effective to the next. (Does not allow "triangles" of all the same type, such as Ghost or Dragon.) Assigns the triangle in order, so if you have "Rival keeps starter" checked in Trainer Pokemon, your rival should correctly have a type that is super-effective against yours.
-* Unique : Ensures no starter shares a type with any other starter. Also works if you custom-choose some starters and assign the others randomly (excepting that it does not prevent your custom chosen starters from sharing types.)
+* Unique : Ensures no starter shares a type with any other starter. Also works if you custom-choose some starters and assign the others randomly (excepting that it does not prevent your custom chosen starters from sharing types with each other.)
 * All one type : Ensures every starter chosen shares a type. This type can be chosen randomly, or you may choose manually. Can be used with random pokemon in custom sets.
 * No dual types : Can be selected along with any other type restriction, including "None". Ensures that all starters are single-type Pokemon. (This ensures that type triangles are not broken or confused by a second type.) Makes no guarantees about their evolutions.
 
