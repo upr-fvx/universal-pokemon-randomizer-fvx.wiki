@@ -101,7 +101,7 @@ Each type will have the same number each of weaknesses, resistances, and immunit
 ### Inverse
 Every weakness will become a resistance and every resistance or immunity will become a weakness. Optionally, some of the weaknesses may become immunities instead of resistances.
 
-#Misc. Tweaks
+# Misc. Tweaks
 
 ## Reusable TMs
 For generations earlier than 5, changes TMs so they don't disappear after use.
