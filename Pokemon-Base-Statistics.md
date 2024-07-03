@@ -137,6 +137,16 @@ Following are the Pokemon that received updated base stats in each generation. N
     * Attack 150 -> 140
     * Special Attack 150 -> 140
 
+### Generation 9
+
+* **Cresselia**
+    * Defense 120 -> 110
+    * Special Defense 130 -> 120
+* **Zacian**
+    * Attack 130-> 120
+* **Zamazenta**
+    * Attack 130 -> 120
+
 ## Similar Strength
 
 When using "Similar Strength" settings for things like evolutions, Trainer Pokemon and Wild Pokemon, replacements are picked in the following way:
