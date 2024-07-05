@@ -1,13 +1,15 @@
+<!-- Pages like these are easy to forget when you're editing the underlying codes, and thus risk getting outdated. There might be some value in automatically generating them in the future. -->
+
 ## Bad Items
 
 There are a variety of settings called "Ban Bad Items". When enabled, these settings will ban the following items, listed by generation.
 
-* [Generation 2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-2)
-* [Generation 3](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-3)
-* [Generation 4](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-4)
-* [Generation 5](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-5)
-* [Generation 6](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-6)
-* [Generation 7](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-7)
+* [Generation 2](#generation-2)
+* [Generation 3](#generation-3)
+* [Generation 4](#generation-4)
+* [Generation 5](#generation-5)
+* [Generation 6](#generation-6)
+* [Generation 7](#generation-7)
 
 ### Generation 2
 
