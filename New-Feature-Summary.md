@@ -45,15 +45,15 @@ For example, if the trainer originally had an Oddish (Grass-Poison), after rando
 
 * Catch-Em-All and Similar Strength have been moved to checkboxes, allowing them to be used at the same time.
 
-## Global Family-to-Family
-
-Replaces each Pokemon, everywhere it is found, with exactly one other Pokemon; also replaces each of its evolutions and pre-evolutions with the evolutions and pre-evolutions of the replacement Pokemon.
-
 ## Location 1-to-1
 
 Replaces each Pokemon in a conceptual "location" with exactly one other Pokemon.
 A location is, more or less, a named area. It may span multiple maps.
 When using this mode, random themes and keep themes are run on the whole location.
+
+## Global Family-to-Family
+
+Replaces each Pokemon, everywhere it is found, with exactly one other Pokemon; also replaces each of its evolutions and pre-evolutions with the evolutions and pre-evolutions of the replacement Pokemon.
 
 ## Preserve Primary Types
 
@@ -79,16 +79,20 @@ This option can be used along with global 1-to-1 and family-to-family.
 
 Allows randomizing the color schemes for Pokemon.
 The new color schemes may be logically chosen based on types or evolutions, or completely random.
-Only supported up to Gen 5 (so far?)
+Support varies by generation: 
+- Gens 1-3 have full support.
+- Gen 4 has partial support, all base form Pokémon have randomizable palettes, but alt forms do not.
+- Gen 5 has partial support, not all base form Pokémon have randomizable palettes.
+- Gens 6 & 7 do not support this feature. 
 
 ## Custom Player Graphics
 
-In 2D games, allows replacing the player's sprites with new sprite sets.
+In Gen 1-3 games, allows replacing the player's sprites with new sprite sets.
 Several preset possibilities are included.
-Not supported for 3D games (gen 6 and up).
+Not supported for Gen 4 and up.
 
-#Types
-*Moved "Update type effectiveness" to the new Types tab.
+# Types
+* Moved "Update type effectiveness" to the new Types tab.
 
 ## Type Effectiveness randomization
 Allows changing the effectiveness of types against each other in various ways:
