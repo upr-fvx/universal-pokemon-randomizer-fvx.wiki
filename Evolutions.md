@@ -10,15 +10,15 @@ These evolutions are always changed, regardless of settings.
 
 Following are the evolutions that are changed by this setting, listed by game.
 
-* [Red/Blue/Yellow](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#redblueyellow)
-* [Gold/Silver/Crystal](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#goldsilvercrystal)
-* [Ruby/Sapphire/Emerald](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#rubysapphireemerald)
-* [FireRed/LeafGreen](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#fireredleafgreen)
-* [Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#diamondpearlplatinum)
-* [HeartGold/SoulSilver](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#heartgoldsoulsilver)
-* [Black/White/Black2/White2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#blackwhiteblack2white2)
-* [X/Y/Omega Ruby/Alpha Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#xyomega-rubyalpha-sapphire)
-* [Sun/Moon/Ultra Sun/Ultra Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#sunmoonultra-sunultra-moon)
+* [Red/Blue/Yellow](#redblueyellow)
+* [Gold/Silver/Crystal](#goldsilvercrystal)
+* [Ruby/Sapphire/Emerald](#rubysapphireemerald)
+* [FireRed/LeafGreen](#fireredleafgreen)
+* [Diamond/Pearl/Platinum](#diamondpearlplatinum)
+* [HeartGold/SoulSilver](#heartgoldsoulsilver)
+* [Black/White/Black2/White2](#blackwhiteblack2white2)
+* [X/Y/Omega Ruby/Alpha Sapphire](#xyomega-rubyalpha-sapphire)
+* [Sun/Moon/Ultra Sun/Ultra Moon](#sunmoonultra-sunultra-moon)
 
 ### Red/Blue/Yellow
 
