@@ -149,56 +149,51 @@ Following are the Pokemon that received updated base stats in each generation. N
 
 ## Similar Strength
 
-When using "Similar Strength" settings for things like evolutions, Trainer Pokemon and Wild Pokemon, replacements are picked in the following way:
+The method of choosing "Similar Strength" Pokemon has changed slightly from the ZX branch. When using "Similar Strength" settings for things like evolutions, Trainer Pokemon and Wild Pokemon, replacements are picked in the following way:
 
 1. Start with the initial viable pool of Pokemon. What this pool includes is dependent on the situation; for example, if randomizing evolutions with the "Same Typing" setting, it would be every Pokemon with the same EXP Curve as the base Pokemon (always applies when randomizing evolutions), sharing at least one type with the base Pokemon (applies when using the "Same Typing" setting). As such, the pool can be quite limited to begin with, depending on settings.
-2. From the pool, add every Pokemon that is within a 10% BST range from the original Pokemon to the "potential replacements" pool.
-3. If less than three candidates have been found, expand the range by 5 percentage points and add every Pokemon within the new range to the "potential replacements" pool. Repeat this step until **one of the following** is true: at least three potential replacements have been found, **or** the range has been expanded at least three times and at least one potential replacement has been found.
-4. Pick a replacement at random from the "potential replacements" pool.
+2. Determine the minimum number of the "similar-strength" pool. This minimum is the lower of 5, or one-quarter the number of Pokemon in the viable pool (rounded down).
+3. From the initial pool, add every Pokemon that is within a 10% BST range from the original Pokemon to the "similar-strength" pool.
+4. If the number of candidates is less than the calculated minimum, expand the range by 5 percentage points and add every Pokemon within the new range to the "similar-strength" pool. Repeat this step until enough Pokemon have been found to meet or exceed the minimum.
+5. Pick a replacement at random from the "similar-strength" pool.
 
-The end result of this is that replacements _typically_ will be within a 10% BST range of the original Pokemon, but it may vary if the initial pool is too limited.
-
-In addition to the above process, a few other things are also taken into consideration:
-* When randomizing evolutions, duplicate evolutions (i.e. having more than one Pokemon evolve into the same Pokemon) are attempted to be avoided, by placing them in a separate "emergency replacements" pool. If no potential replacement is found after the range has been expanded twice, evolutions can be picked from the "emergency replacements" pool, allowing for duplicate evolutions.
-* When randomizing Trainer Pokemon with the "Even Distribution" setting, Pokemon that have been chosen fewer times than average are attempted to be picked from the "potential replacements" pool.
-* When randomizing Static Pokemon with the "Limit Main-Game Legendaries" setting, the initial BST range for [the affected Pokemon](Static-Pokemon#limit-main-game-legendaries) is 20% instead of 10% and only expands downwards.
+The end result of this is that replacements _typically_ will be within a 10% BST range of the original Pokemon, but it may vary if the initial pool is too limited. Compared to ZX's method, this method tends towards slightly larger pools at the cost of allowing more variation from the original BST.
 
 ---
 
-Following is an example to illustrate the process:
+Following is an example to illustrate the process, including the differences from ZX's method:
 
-We are picking a replacement evolution for Abra in a Generation 5 game. Abra's original evolution, Kadabra, has 400 BST. We are using the setting that standardizes EXP curves, and the "Same Typing" setting for evolutions.
+We are picking a replacement wild Pokemon for Seedot, which has a BST of 220, in a Generation 3 game. We are using the "Keep Primary Type" setting, so the replacement must be Grass-type.
 
-We start by looking for Psychic-type Pokemon in the 360-440 BST range. This yields the following Pokemon:
+There are 41 Grass-type Pokemon in Generation 3, so the minimum pool size would remain at the default of 5. However, let's say we're using global 1-to-1 (which only allows each Pokemon to be chosen once) and most of the Pokemon have already been chosen, so there are only 16 left. This then gives us a minimum pool of 4.
+
+We start by looking for Grass-type Pokemon in the range 198-242. This range includes only Seedot and Lotad.
 ```
-Lunatone (440)
-Solrock (440)
-Chimecho (425)
-Swoobat (425)
-Metang (420)
-Medicham (410)
-Wobbuffet (405)
-Gothorita (390)
-Duosion (370)
+Seedot (220)
+Lotad (220)
 ```
 
-However, let's say that all of these except for Gothorita and Duosion already have been picked as evolutions for other Pokemon. As such, Gothorita and Duosion are added to the "potential replacements" pool and the rest are added to the "emergency replacements" pool.
+However, let's say Lotad has already been chosen. Thus, Seedot is our only option.
 
-Since we don't have three potential replacements yet, the range is expanded by 5 percentage points and is now 340-460. This yields the following Pokemon:
+Since we don't have four potential replacements yet, the range is expanded by 5 percentage points and is now 187-253. This adds Hoppip (250) to the list of possible Pokemon. 
 ```
-Mr. Mime (460)
-Jynx (455)
-Girafarig (455)
-```
-
-Let's say none of these have been picked as evolutions yet. They are all added to the "potential replacements" pool. At this point, we have found at least three potential replacements, so we will stop looking. Our final pool that we will pick from is:
-
-```
-Mr. Mime (460)
-Jynx (455)
-Girafarig (455)
-Gothorita (390)
-Duosion (370)
+Seedot (220)
+Hoppip (250)
 ```
 
-The replacement is chosen at random from this pool; it ends up being Jynx. Congratulations! It's a high roll.
+We still don't have four, so we expand again, finding Sunkern at the bottom of the range (176-264).
+```
+Sunkern (180)
+Seedot (220)
+Hoppip (250)
+```
+
+If we were using ZX's method, we would stop here. However, in FVX we have no limit to the number of cycles, and we still have not reached four Pokemon, so we expand twice more, to 165-275 (no new Pokemon) and then to 154-286. This adds Paras.
+```
+Sunkern (180)
+Seedot (220)
+Hoppip (250)
+Paras (285)
+```
+
+The replacement is chosen at random from this pool; it ends up being Paras, a result that would not have been possible in ZX.
